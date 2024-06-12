@@ -36,20 +36,91 @@ Kann ein Element der derzeitigen Sektion angefügt werden.
 
 Der zweite Parameter beschreibt den Typen des Elements. 
 Es kann zwischen verschiedenen Typen gewählt werden:
-* FormElement.TypeEnum.
-* FormElement.TypeEnum.
+* FormElement.TypeEnum.TEXT
+* FormElement.TypeEnum.ADDRESS
+* FormElement.TypeEnum.IBAN
+* FormElement.TypeEnum.DATE
+* FormElement.TypeEnum.MONEY
+* FormElement.TypeEnum.TEXTMULTILINE
+* FormElement.TypeEnum.BOOL
 
+`Beschreibung` beschreibt das Element.
 
+`hilfe` kann zum Anzeigen von Hilfetexten verwendet werden, soll keiner angezeigt werden, so ist es auf `null` zu setzen.
 
 Der letzte Parameter, `ID` identifiziert dieses Feld in diesem Formular eindeutig. Die `ID` wir auch für den [Export verwendet.](https://github.com/MaxTrautwein/AStA-Digital-Forms/wiki/PDF-Export#thymeleaf-werte-%C3%BCbergeben)
 
+Sind alle Sektionen erstellt, so können diese angefügt werden
+```java
+form.setForm(sections);
+```
 
+### Anhänge
+Anhänge sind zusätzliche Elemente, welche dem Formular beizufügen sind.
 
+```java
+List<Attachment> attachments = new ArrayList<>();
+```
 
+Es kann nun zwischen 3 Typen von Anhängen unterscheiden werden.
+#### User-Attachment
+Sind, Anhänge, welche eventuell angefügt werden müssen.
+Dies kann nicht automatisiert festgestellt werden.
+Erstellen mit:
+```java
+attachments.add(createUserAttachment("ID",
+                "Bescheibungen",
+                "Hilfe"));
+```
 
+#### Required-Attachment
+Sind Anhänge, welche immer beizufügen sind.
+Erstellen mit:
+```java
+attachments.add(createRequierdAttachment("ID",
+                "Bescheibungen",
+                "Hilfe"));
+```
+#### Conditional-Attachment
+Sind Anhänge, welche unter bestimmten, automatisch feststellbaren Bedingungen benötigt werden.
 
+Erstellen mit:
+```java
+attachments.add(createAttachment("ID","Bescheibungen",
+                "Hilfe",
+                Attachment.RequiredEnum.CONDITIONAL,"Referenz","Bedingung"));
+```
 
+#### Parameter Erklärung
+`ID` eindeutige ID des Anhangs innerhalb des Formulars
 
+`Bescheibungen` Beschreibung zu dem Anhang
+
+`Hilfe` Hilfestellung zu dem Anhang, kann, falls nicht benötigt auf `null` gesetzt werden.
+
+`Referenz` Referenziert eine Element `ID` aus diesem Formular **INSERT LINK**
+
+`Bedingung` definiert die Match-Bedingung zu dem referenzierten Element.
+Ohne ein spezielles Präfix werden die Werte auf Gleichheit geprüft.
+
+Folgende Präfixe ist implementiert:
+* > Größer
+* < Kleiner
+* = Gleich
+* ! Ungleich
+
+Sind alle Anhänge erstellt, so können diese dem Formular beigefügt werden mit:
+```java
+form.setAttachments(attachments);
+```
+
+### Speichern
+Speicher mit:
+```java
+Form newForm = repository.save(form);
+```
+
+`newForm` ist die gespeicherte Vorlage. Die Variable wird im folgenden Schritt verwendet, um die ID des Formulars zu erhalten.
 
 ## Formular Vorlage Export Link
 Link zwichen Form ID & PDF Vorlage.
