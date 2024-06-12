@@ -45,7 +45,6 @@ Sollte das Realm von Keycloak nicht `DigitalForms`, so muss dies ebenfalls angep
 abgesehen davon ist in [auth.config.ts](https://github.com/MaxTrautwein/AStA-Digital-Forms/blob/master/Frontend/src/app/auth.config.ts) `issuer` auf `AUTH_DOMAIN` anzupassen und bei Bedarf das Realm anzupassen.
 Sollte die `clientId` im Realm nicht `df` entsprechen, so ist dies ebenfalls hier anzupassen.
 
+## Deploy
 
-
-
-
+Durch Ausführen von `./DeployFromGit.sh`
