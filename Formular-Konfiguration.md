@@ -125,9 +125,47 @@ Form newForm = repository.save(form);
 `newForm` ist die gespeicherte Vorlage. Die Variable wird im folgenden Schritt verwendet, um die ID des Formulars zu erhalten.
 
 ## Formular Vorlage Export Link
-Link zwichen Form ID & PDF Vorlage.
-Hier wird der name der html benötigt
+Link zwischen [Form ID](https://github.com/MaxTrautwein/AStA-Digital-Forms/wiki/Formular-Konfiguration#speichern) & PDF Vorlage.
+Hier wird der [name der html](https://github.com/MaxTrautwein/AStA-Digital-Forms/wiki/PDF-Export#name) benötigt.
+
+Speichern und Erstellen mit:
+```java
+pdfRepository.save(new TemplatePDF(newForm.getId(), "name der html"));
+```
+`newForm.getId()` greift auf die ID aus dem vorherigen Schritt zu.
+
+`name der html` ist der Name aus [PDF Export](https://github.com/MaxTrautwein/AStA-Digital-Forms/wiki/PDF-Export#name)
 
 ## Antrag Abrechnungs-Gruppierung
 Gruppierung von einem Antrag auf ein oder mehrerer Abrechnungen.
 Im Falle von mehreren soll eine Begründung/Brechreibung für die einzelnen hinterlegt werden.
+
+### Erstellen
+```
+tg = createTemplateGroup("Titel", "Beschribung", newForm.getId());
+```
+`Titel` Titel der Gruppierung
+
+`Beschribung` Beschreibung der Gruppierung
+
+`newForm.getId()` ID des Antrags
+
+### Abrechnung(en) Beifügen
+
+```java
+tg.getRechnungen().add(Id_Erstattung);
+```
+
+`Id_Erstattung` ID des Erstattungsformulars
+
+Bei mehr als einer möglichen Abrechnung ist eine Wahlbegründung beizufügen:
+```java
+tg.getReasons().add("Begründung");
+```
+
+`Begründung` Soll dem Nutzer vermitteln, warum diese Option im vergeblich zu den anderen zu wählen ist.
+ 
+### Speichern
+```java
+tgRepository.save(tg);
+```
