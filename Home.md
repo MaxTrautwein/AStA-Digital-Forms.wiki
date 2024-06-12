@@ -10,7 +10,11 @@ Das Projekt ist aus einem Kundenauftrag (AStA) als teil eines Moduls and der HS-
 
 ## FAQ / Common Issues
 
+Siehe: [FAQ](https://github.com/MaxTrautwein/AStA-Digital-Forms/wiki/FAQ---Common-Issues)
+
 ## Configuration
+
+Siehe: ...
 
 
 
