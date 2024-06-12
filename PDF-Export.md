@@ -10,7 +10,7 @@ Vorlagen müssen unter [Backend/src/main/resources/templates/](https://github.co
 Die Vorlagen sind als HTML Seiten implementiert, welch auf **Chromium** korrekt dargestellt werden sollen.
 _Die Darstellung auf anderen Browsern ist irrelevant für den Export_
 
-die werte Übergabe erfolgt mithilfe von [Thymeleaf](https://www.thymeleaf.org/) mehr dazu unter **INSERT LINK**
+die werte Übergabe erfolgt mithilfe von [Thymeleaf](https://www.thymeleaf.org/) mehr dazu unter [Thymeleaf werte Übergeben](https://github.com/MaxTrautwein/AStA-Digital-Forms/wiki/PDF-Export#thymeleaf-werte-%C3%BCbergeben)
 
 ## Name
 Der Dateiname einer Vorlage sollte keine Leerzeichen oder anderweitige Whitespace / Sonderzeichen enthalten.
