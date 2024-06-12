@@ -15,7 +15,7 @@ die werte Übergabe erfolgt mithilfe von [Thymeleaf](https://www.thymeleaf.org/)
 ## Name
 Der Dateiname einer Vorlage sollte keine Leerzeichen oder anderweitige Whitespace / Sonderzeichen enthalten.
 
-Der Name wird bei der Verlinkung zu einem Formular wieder benötigt. (**INSERT LINK**)
+Der Name wird bei der Verlinkung zu einem Formular wieder benötigt. ([Formular Vorlage Export link](https://github.com/MaxTrautwein/AStA-Digital-Forms/wiki/Formular-Konfiguration#formular-vorlage-export-link))
 
 ## Hilfestellungen
 Das Erstellen von Templates kann am Anfang etwas überwältigend und zeitintensiv sein. 
@@ -37,7 +37,7 @@ Das sieht dann etwa so aus:
 dabei ist für Thymeleaf folgender teil relevant: `th:value="${bez}"`
 
 `bez` ist die variable auf welcher der wert erwartet wird.
-Technisch muss dieser Wert der `id` des zugehörigen FormElements entsprechen, welche unter **INSERT LINK** konfiguriert wird.
+Technisch muss dieser Wert der `id` des zugehörigen FormElements entsprechen, welche unter [Formular Vorlage](https://github.com/MaxTrautwein/AStA-Digital-Forms/wiki/Formular-Konfiguration#formular-vorlage) konfiguriert wird.
 
 ### Sonderfälle
 Nicht alle Element lassen sich so 1:1 abbilden. In welchem Format Sonderfälle erwartet werden, ist in diesem Teil beschrieben
