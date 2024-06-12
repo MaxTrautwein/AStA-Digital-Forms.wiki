@@ -38,7 +38,12 @@ Lader [DeployFromGit.sh](https://gist.githubusercontent.com/MaxTrautwein/59dcb20
 ### Note
 Es ist eine Anpassung zu machen, sodass die url der OpenAPI Spezifikation der eigenen BACKEND_DOMAIN` gleicht sihe: [openapi.yaml#L13](https://github.com/MaxTrautwein/AStA-Digital-Forms/blob/master/Backend/src/main/resources/openapi.yaml#L13)
 
-Es ...
+Es ist ebenfalls nötig in den [application.properties](https://github.com/MaxTrautwein/AStA-Digital-Forms/blob/b4ab1c8695a6919f958f01b5880cd3b5bc56e85f/Backend/src/main/resources/application.properties#L5-L7) `spring.security.oauth2.resourceserver.jwt.issuer-uri` und `spring.security.oauth2.resourceserver.jwt.jwk-set-uri` auf die `AUTH_DOMAIN` anzupassen.
+Sollte das Realm von Keycloak nicht `DigitalForms`, so muss dies ebenfalls angepasst werden.
+`cors.allowed.origins`sollte `FRONTEND_DOMAIN` erlauben
+
+abgesehen davon ist in [auth.config.ts](https://github.com/MaxTrautwein/AStA-Digital-Forms/blob/master/Frontend/src/app/auth.config.ts) `issuer` auf `AUTH_DOMAIN` anzupassen und bei Bedarf das Realm anzupassen.
+Sollte die `clientId` im Realm nicht `df` entsprechen, so ist dies ebenfalls hier anzupassen.
 
 
 
