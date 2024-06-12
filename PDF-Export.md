@@ -26,4 +26,20 @@ Dabei wird auch ein gemeinsames Stylesheet verwendet, welches neben dem Styling 
 
 Abgesehen davon kann das orientieren an bereits existierenden Vorlagen hilfreich sein. 
 
+## Thymeleaf Werte übergeben
+Um die Werte von Formularen übergeben zu können wird [Thymeleaf](https://www.thymeleaf.org/) eingesetzt.
 
+Das sieht dann etwa so aus:
+```html
+<input class="FirstPageGeneral" type="text" th:value="${bez}">
+```
+
+dabei ist für Thymeleaf folgender teil relevant: `th:value="${bez}"`
+
+`bez` ist die variable auf welcher der wert erwartet wird.
+Technisch muss dieser Wert der `id` des zugehörigen FormElements entsprechen, welche unter **INSERT LINK** konfiguriert wird.
+
+### Sonderfälle
+Nicht alle Element lassen sich so 1:1 abbilden. In welchem Format Sonderfälle erwartet werden, ist in diesem Teil beschrieben
+
+**INSERT STUFF ONCE WE HAVE THEM**
