@@ -4,14 +4,14 @@ _Hier wird dies am Beispiel von Traefik gezeigt._
 
 Die Script gegen von folgender Ordnerstruktur aus:
 
-~
-~/Deployment
-~/Deployment/AUTH_DOMAIN
-~/Deployment/BACKEND_DOMAIN
-~/Deployment/FRONTEND_DOMAIN
-~/Deployment/docker-compose.yaml 
-~/Deployment/DeployFromGit.sh
-~/Git/AStA-Digital-Forms/
+~<br>
+~/Deployment<br>
+~/Deployment/AUTH_DOMAIN<br>
+~/Deployment/BACKEND_DOMAIN<br>
+~/Deployment/FRONTEND_DOMAIN<br>
+~/Deployment/docker-compose.yaml<br>
+~/Deployment/DeployFromGit.sh<br>
+~/Git/AStA-Digital-Forms/<br>
 
 _Bei Abweichungen müssen Anpassungen gemacht werden_
 
