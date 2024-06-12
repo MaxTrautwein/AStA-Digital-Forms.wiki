@@ -14,7 +14,8 @@ Siehe: [FAQ](https://github.com/MaxTrautwein/AStA-Digital-Forms/wiki/FAQ---Commo
 
 ## Configuration
 
-Siehe: ...
+* [Formular Konfiguration](https://github.com/MaxTrautwein/AStA-Digital-Forms/wiki/Formular-Konfiguration)
+* [PDF Export](https://github.com/MaxTrautwein/AStA-Digital-Forms/wiki/PDF-Export)
 
 
 
