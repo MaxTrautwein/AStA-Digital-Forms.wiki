@@ -42,4 +42,7 @@ Technisch muss dieser Wert der `id` des zugehörigen FormElements entsprechen, w
 ### Sonderfälle
 Nicht alle Element lassen sich so 1:1 abbilden. In welchem Format Sonderfälle erwartet werden, ist in diesem Teil beschrieben
 
-**INSERT STUFF ONCE WE HAVE THEM**
+#### BOOL
+Bei vielen Formularen ist zwischen Haken für Ja und Nein zu unterscheiden.
+* `id` + `_YES` für den Ja-Fall
+* `id` + `_NO` für den Nein-Fall
