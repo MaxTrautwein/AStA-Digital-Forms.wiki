@@ -169,3 +169,11 @@ tg.getReasons().add("Begründung");
 ```java
 tgRepository.save(tg);
 ```
+
+## Änderungen übernehmen
+Um Änderungen zu übernehmen, muss die derzeitige Datenbank komplett geleert werden.
+
+Aus dem Repository mit: 
+```
+sudo rm -rf ./DB/data/
+```
