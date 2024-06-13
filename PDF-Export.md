@@ -40,9 +40,23 @@ dabei ist für Thymeleaf folgender teil relevant: `th:value="${bez}"`
 Technisch muss dieser Wert der `id` des zugehörigen FormElements entsprechen, welche unter [Formular Vorlage](https://github.com/MaxTrautwein/AStA-Digital-Forms/wiki/Formular-Konfiguration#formular-vorlage) konfiguriert wird.
 
 ### Sonderfälle
-Nicht alle Element lassen sich so 1:1 abbilden. In welchem Format Sonderfälle erwartet werden, ist in diesem Teil beschrieben
+Nicht alle Element lassen sich so 1:1 gleich abbilden. In welchem Format Sonderfälle erwartet werden, ist in diesem Teil beschrieben
 
 #### BOOL
 Bei vielen Formularen ist zwischen Haken für Ja und Nein zu unterscheiden.
-* `id` + `_YES` für den Ja-Fall
-* `id` + `_NO` für den Nein-Fall
+* `th:checked="${id + _YES}"` für den Ja-Fall
+* `th:checked="${id + _NO}"` für den Nein-Fall
+
+#### TEXTMULTILINE
+`th:text="${id}"`
+
+#### IBAN
+Für jedes Feld aufgeteilt:
+```
+th:value="${id + _1}"
+th:value="${id + _2}"
+th:value="${id + _3}"
+th:value="${id + _4}"
+th:value="${id + _5}"
+th:value="${id + _6}"
+```
