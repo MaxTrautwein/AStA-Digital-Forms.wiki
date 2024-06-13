@@ -52,6 +52,8 @@ Es kann zwischen verschiedenen Typen gewählt werden:
 
 Der letzte Parameter, `ID` identifiziert dieses Feld in diesem Formular eindeutig. Die `ID` wir auch für den [Export verwendet.](https://github.com/MaxTrautwein/AStA-Digital-Forms/wiki/PDF-Export#thymeleaf-werte-%C3%BCbergeben)
 
+**Note:** _Die `ID` darf nur aus `A` bis `Z` (klein und groß) sowie `_` zusammensetzen_
+
 Sind alle Sektionen erstellt, so können diese angefügt werden
 ```java
 form.setForm(sections);
