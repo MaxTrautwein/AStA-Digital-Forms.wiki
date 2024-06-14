@@ -108,10 +108,10 @@ attachments.add(createAttachment("ID","Bescheibungen",
 Ohne ein spezielles Präfix werden die Werte auf Gleichheit geprüft.
 
 Folgende Präfixe ist implementiert:
-* > Größer
-* < Kleiner
-* = Gleich
-* ! Ungleich
+* `>` Größer
+* `<` Kleiner
+* `=` Gleich
+* `!` Ungleich
 
 Sind alle Anhänge erstellt, so können diese dem Formular beigefügt werden mit:
 ```java
