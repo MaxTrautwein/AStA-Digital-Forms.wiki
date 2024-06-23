@@ -29,5 +29,5 @@ Sicherstellen, dass die `.patch` Files in UTF-8 formatiert sind.
 
 ## Docker Support
 Unter Windows sind nicht alle Docker Features vollständig unterstützt.
-Daher kann für die Entwicklung darauf [Windows_LocalTest.patch](https://github.com/MaxTrautwein/AStA-Digital-Forms/blob/master/Windows_LocalTest.patch) verwendet werden
+Daher kann für die Entwicklung darauf [Windows_LocalTest.patch](https://github.com/MaxTrautwein/AStA-Digital-Forms/blob/master/Windows_LocalTest.patch) verwendet werden.
 
