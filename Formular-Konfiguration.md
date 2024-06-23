@@ -100,7 +100,7 @@ attachments.add(createAttachment("ID","Bescheibungen",
 
 `Bescheibungen` Beschreibung zu dem Anhang
 
-`Hilfe` Hilfestellung zu dem Anhang, kann, falls nicht benötigt auf `null` gesetzt werden.
+`Hilfe` Hilfestellung zu dem Anhang, kann, falls nicht, benötigt auf `null` gesetzt werden.
 
 `Referenz` Referenziert eine Element `ID` aus diesem Formular [(Element ID)](https://github.com/MaxTrautwein/AStA-Digital-Forms/wiki/Formular-Konfiguration#parameter-form-element)
 
