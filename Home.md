@@ -1,6 +1,6 @@
 # Projekt Info
 
-Das Projekt ist aus einem Kundenauftrag (AStA) als teil eines Moduls and der HS-Essslingen Entsanden.
+Das Projekt ist aus einem Kundenauftrag (AStA) als Teil eines Moduls an der HS-Esslingen entstanden.
 
 ## Deployment
 
