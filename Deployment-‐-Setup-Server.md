@@ -20,7 +20,7 @@ Bei BW-Cloud per Default aktiviert
 
 ## ssh login
 Die Anmeldung mit Username und Passwort sollte unbedingt Verboten sein.
-Der Login sollte ausschließlich per SSH key möglich sein
+Der Login sollte ausschließlich per SSH key möglich sein.
 
 ## fail2ban
 Um Angriffen zusätzlich entgegenzuwirken, sollte fail2ban verwendet werden.
@@ -99,7 +99,7 @@ nvm install node
 ```
 
 ## Install Java
-Requierd for openapi-generator-cli
+Required for openapi-generator-cli
 ```
  sudo apt install default-jre
 ```
