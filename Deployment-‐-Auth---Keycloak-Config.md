@@ -1,4 +1,4 @@
-#General
+# General
 Es wird davon ausgegangen, dass Keycloak verwendet wird.
 Solange pkce unterstützt wird, könnten allerdings auch andere Auth Backends verwendet werden.
 _Einstellungen für andere Auth Backends sind hier nicht näher beschrieben._
